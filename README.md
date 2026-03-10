@@ -5,7 +5,7 @@ A modular Bash Script toolkit designed to automate core tasks in Linux/Unix envi
 ## Author
 **S G Sumanth**
 📧 sumanthusha01@gmail.com
-🔗 [LinkedIn](https://linkedin.com/in/sumanth) | [GitHub](https://github.com/sumanth)
+🔗 [LinkedIn](https://linkedin.com/in/sumanth) 
 
 ---
 
@@ -499,17 +499,4 @@ This project is open-source and available for educational and professional use.
 
 **S G Sumanth**
 📧 sumanthusha01@gmail.com
-📱 +91 8792847800
-🔗 [LinkedIn](https://linkedin.com/in/sumanth) | [GitHub](https://github.com/sumanth)
-
----
-
-## Acknowledgments
-
-This toolkit was developed as part of a portfolio to demonstrate:
-- Shell scripting proficiency
-- DevOps automation skills
-- System administration capabilities
-- Software engineering best practices
-
-Built with ❤️ for the DevOps community.
+🔗 [LinkedIn](https://linkedin.com/in/sumanth)
